@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Dark Mode Tokens — Default Hero Experience (design.md Section 2) -->
+    <color name="bg_canvas">#0B0B10</color>
+    <color name="bg_surface">#15151E</color>
+    <color name="bg_surface_elevated">#1F1F2C</color>
+    <color name="border_subtle">#2A2A3B</color>
+
+    <color name="text_primary">#FFFFFF</color>
+    <color name="text_secondary">#A1A1B5</color>
+    <color name="text_muted">#6E6E85</color>
+
+    <!-- Brand & Accents -->
+    <color name="accent_primary">#6C5CE7</color>
+    <color name="accent_primary_pressed">#8A7CFF</color>
+    <color name="accent_secondary">#8A7CFF</color>
+    <color name="accent_coral">#FF4F81</color>
+    <color name="accent_primary_soft">#246C5CE7</color>
+    <color name="accent_primary_glow">#3D6C5CE7</color>
+    <color name="on_primary">#FFFFFF</color>
+
+    <!-- Signature Gradients -->
+    <color name="gradient_hero_start">#2B244F</color>
+    <color name="gradient_hero_center">#6C5CE7</color>
+    <color name="gradient_hero_end">#9B51E0</color>
+    <color name="gradient_hero_stack_back">#1F1A3B</color>
+    <color name="gradient_alert_start">#3A1A2B</color>
+    <color name="gradient_alert_end">#FF4F81</color>
+    <color name="hero_text_primary">#FFFFFF</color>
+    <color name="hero_text_secondary">#D6D2F7</color>
+
+    <!-- Semantic Status -->
+    <color name="status_safe">#10D981</color>
+    <color name="status_safe_bg">#0D2B22</color>
+    <color name="status_warning">#FFB020</color>
+    <color name="status_warning_bg">#2E230D</color>
+    <color name="status_danger">#FF4757</color>
+    <color name="status_danger_bg">#33141A</color>
+    <color name="status_neutral">#A1A1B5</color>
+    <color name="status_neutral_bg">#1F1F2C</color>
+
+    <!-- Overlays & Scrims -->
+    <color name="scrim_dark">#A60B0B10</color>
+    <color name="backdrop_dim">#A6000000</color>
+
+    <color name="header_border">#33FFFFFF</color>
+</resources>

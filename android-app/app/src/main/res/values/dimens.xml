@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- 4dp Base Grid (design.md Section 2) -->
+    <dimen name="space_xs">4dp</dimen>
+    <dimen name="space_1">8dp</dimen>
+    <dimen name="space_1_5">12dp</dimen>
+    <dimen name="space_2">16dp</dimen>
+    <dimen name="space_2_5">20dp</dimen>
+    <dimen name="space_3">24dp</dimen>
+    <dimen name="space_4">32dp</dimen>
+
+    <!-- Layout & Padding -->
+    <dimen name="screen_padding_horizontal">20dp</dimen>
+    <dimen name="card_padding_hero">20dp</dimen>
+    <dimen name="card_padding">16dp</dimen>
+
+    <!-- Corner Radii -->
+    <dimen name="hero_card_radius">24dp</dimen>
+    <dimen name="sheet_top_radius">28dp</dimen>
+    <dimen name="card_radius">16dp</dimen>
+    <dimen name="control_radius">16dp</dimen>
+    <dimen name="pill_radius">999dp</dimen>
+    <dimen name="scan_frame_radius">20dp</dimen>
+
+    <!-- Component Sizes & Touch Targets -->
+    <dimen name="min_tap_target">48dp</dimen>
+    <dimen name="primary_button_height">54dp</dimen>
+    <dimen name="input_height">56dp</dimen>
+    <dimen name="list_row_min_height">68dp</dimen>
+    <dimen name="avatar_size">44dp</dimen>
+    <dimen name="icon_standard">24dp</dimen>
+    <dimen name="icon_pill">20dp</dimen>
+</resources>
